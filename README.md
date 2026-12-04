@@ -4,6 +4,16 @@ Full-stack web application for browsing automobile spare parts and managing vehi
 
 ---
 
+## Architecture
+
+```mermaid
+flowchart LR
+    A[React 18 Frontend] -->|HTTP / JSON| B[Flask 3 API - main.py]
+    B -->|SQLAlchemy / PyMySQL| C[(MySQL - schema.sql)]
+```
+
+---
+
 ## Tech Stack
 
 - **Frontend:** React 18, React Router 6

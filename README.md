@@ -1,5 +1,7 @@
 # GearDrive — Automobile Spare Parts & Service Platform
 
+[![CI](https://github.com/Dharshanreddy003/GearDrive-Automobile-Spare-Parts-Service-Website/actions/workflows/ci.yml/badge.svg)](https://github.com/Dharshanreddy003/GearDrive-Automobile-Spare-Parts-Service-Website/actions/workflows/ci.yml)
+
 Full-stack web application for browsing automobile spare parts and managing vehicle service workflows, powered by a **React** frontend and a **Flask + MySQL** backend.
 
 ---
